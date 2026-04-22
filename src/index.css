@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #1c2a78;
+  --color-navy-dark: #0f1a4e;
+  --color-navy-deeper: #080f30;
+  --color-score-green: #4ADE80;
+  --font-family-sans: "Inter", system-ui, sans-serif;
+  --font-family-display: "Outfit", system-ui, sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: white;
+  color: #111827;
+  font-family: "Inter", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
