@@ -31,13 +31,10 @@ const Navbar = () => {
       <div className="max-w-full mx-auto px-4 sm:px-8 lg:px-12">
         <div className="flex justify-between items-center h-16 md:h-20">
           {/* Logo */}
-          <div className="flex items-center space-x-2">
-            <div className="w-8 h-8 md:w-10 md:h-10 rounded-xl flex items-center justify-center shadow-lg" style={{ background: '#4ADE80' }}>
-              <svg width="20" height="20" viewBox="0 0 18 18" fill="none">
-                <path d="M9 2L15 6V12L9 16L3 12V6L9 2Z" fill="#1c2a78" />
-              </svg>
+          <div className="flex items-center">
+            <div className="bg-white p-1.5 md:p-2 rounded-xl shadow-sm">
+              <img src="/logo.png" alt="Logo" className="h-8 md:h-10 w-auto object-contain" />
             </div>
-            <span className="text-xl md:text-2xl font-bold text-white tracking-tight">Primescore</span>
           </div>
 
           {/* Desktop Nav Links */}

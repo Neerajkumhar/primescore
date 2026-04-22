@@ -7,17 +7,14 @@ const Footer = () => {
 
   return (
     <footer style={{ background: '#080f30', borderTop: '1px solid rgba(255,255,255,0.06)' }}>
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8">
+      <div className="max-w-full mx-auto px-4 sm:px-8 lg:px-12 pt-16 pb-8">
         <div className="grid grid-cols-1 md:grid-cols-5 gap-10 mb-12">
           {/* Brand */}
           <div className="md:col-span-2">
-            <div className="flex items-center space-x-2 mb-4">
-              <div className="w-8 h-8 rounded-lg flex items-center justify-center" style={{ background: '#4ADE80' }}>
-                <svg width="16" height="16" viewBox="0 0 18 18" fill="none">
-                  <path d="M9 2L15 6V12L9 16L3 12V6L9 2Z" fill="#1c2a78" />
-                </svg>
+            <div className="flex items-center mb-6">
+              <div className="bg-white p-2 rounded-xl inline-block shadow-sm">
+                <img src="/logo.png" alt="Logo" className="h-10 md:h-12 w-auto object-contain" />
               </div>
-              <span className="text-xl font-bold text-white">Primescore</span>
             </div>
             <p className="text-sm text-blue-300 leading-relaxed mb-6 max-w-xs">
               India's first AI-powered multi-bureau credit rectification platform. Helping Indians take control of their financial identity.
